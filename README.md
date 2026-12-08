@@ -18,7 +18,7 @@ pnpm dev         # serveur de développement
 pnpm build       # site statique dans .vitepress/dist
 pnpm preview     # sert le build
 pnpm test        # tests des conversions, du formatage et des routes
-pnpm typecheck   # vérification de types (vue-tsc)
+pnpm type-check  # vérification de types (vue-tsc)
 pnpm lint        # ESLint (config antfu)
 ```
 

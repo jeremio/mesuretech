@@ -1,5 +1,5 @@
 [build]
-command = "pnpm test && pnpm typecheck && pnpm build"
+command = "pnpm test && pnpm type-check && pnpm build"
 publish = ".vitepress/dist"
 
 [build.environment]
