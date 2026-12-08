@@ -4,7 +4,7 @@ publish = ".vitepress/dist"
 
 [build.environment]
 NODE_VERSION = "26"
-PNPM_VERSION = "12.4.1"
+PNPM_VERSION = "12.18.0"
 
 # Anciennes adresses de l'application Vue, redirigees vers les pages VitePress
 [[redirects]]
